@@ -1,0 +1,52 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <title>LearnLoop - SkillCoins</title>
+  <link rel="stylesheet" href="css/styles.css">
+</head>
+<body>
+
+<header>
+  <a class="logo">LEARNLOOP ∞</a>
+  <nav>
+      <a href="index.html">Home</a>
+      <a href="about.html">About</a>
+      <a href="features.html">Features</a>
+      <a class="active" href="skillcoins.html">SkillCoins</a>
+      <a href="contact.html">Contact</a>
+  </nav>
+</header>
+
+<section class="section">
+  <h2>SkillCoins Reward System</h2>
+
+  <table>
+    <tr><th>Average Rating</th><th>SkillCoins Earned</th></tr>
+    <tr><td>1–1.9</td><td>2</td></tr>
+    <tr><td>2–2.9</td><td>4</td></tr>
+    <tr><td>3–3.9</td><td>6</td></tr>
+    <tr><td>4–4.4</td><td>8</td></tr>
+    <tr><td>4.5–5</td><td>12</td></tr>
+  </table>
+
+  <h3>Calculate Your SkillCoins</h3>
+  <input type="number" placeholder="Enter rating (1-5)" id="rating">
+  <button onclick="calculate()">Check SkillCoins</button>
+  <p id="result"></p>
+
+  <h3>Sample Profile</h3>
+  <div class="profile">
+    <p><strong>Name:</strong> Ananya Sharma</p>
+    <p><strong>Skill:</strong> Python Basics</p>
+    <p><strong>Average Rating:</strong> 4.3 ★</p>
+    <p><strong>SkillCoins:</strong> 8 Coins</p>
+  </div>
+
+</section>
+
+<footer>© 2025 LearnLoop</footer>
+
+<script src="js/script.js"></script>
+</body>
+</html>
